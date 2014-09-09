@@ -18,6 +18,6 @@ We're standardizing on Sublime Text 3 and Visual Studio (currently 2013). **ST3 
 
 Actually, me too. But the goal here is to gain the efficiencies that come from adopting standards and automating the minutiae. There are lots of tools for both ST3 and VS that we'll be able to take advantage of - but many additional tools will be developed over time by our team. Focusing on these two IDEs means we get better quality tooling and we don't lose the efficiency gains by supporting other IDEs.
 
-#### [Setting Up Sublime Text 3]()
+#### [Setting Up Sublime Text 3](SetupSublimeText3)
 
-#### [Setting Up Visual Studio 2013]()
+#### [Setting Up Visual Studio 2013](SetupVisualStudio2013)
