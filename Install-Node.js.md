@@ -16,7 +16,7 @@ For Windows, we're currently using [nodist](https://github.com/marcelklehr/nodis
 ## Mac/Linux
 
 **Prerequisites**:
-* [Install Git](http://git-scm.com/download)
+* If it's not already installed for some reason, [install Git](http://git-scm.com/download)
 
 > Do *NOT* use HomeBrew or any other package manager to install Node. If you have done so, you will need to remove it, and start with a clean slate
 
