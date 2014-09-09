@@ -1,5 +1,17 @@
 ## Windows
 
+**Prerequisites**:
+* [Install msysgit](http://msysgit.github.io/)
+* [Install PowerShell]()
+* Enable PowerShell scripts by entering `set-executionpolicy remotesigned` in a PowerShell prompt.
+
+For Windows, we're currently using [nodist](https://github.com/marcelklehr/nodist) to manage different version of Node.js being installed side-by-side.
+
+* Follow the DIY Install instructions in the [nodist README](). We recommend using GitBash to clone the nodist repo, and then do the other steps (SETX steps for environment variables and the nodist selfupdate) in Powershell.
+* It's likely you will need to reboot once you set your env variables (the SETX steps).
+
+
+
 ## Mac/Linux
 
 > Do *NOT* use HomeBrew or any other package manager to install Node. If you have done so, you will need to remove it, and start with a clean slate
