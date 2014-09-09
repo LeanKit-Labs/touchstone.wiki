@@ -5,6 +5,11 @@ Welcome to ***Touchstone*** - the overall guide to LeanKit's coding and project 
 
 In other words - it's not fair to put forth style guides without automating as much of it as humanly possible.
 
+### Guides
+
+#### [Linting JavaScript](Linting JavaScript)
+#### [Formatting JavaScript](Formatting JavaScript)
+
 ### Why
 We're pulling from years of experience and lessons-learned, as well as what we've seen enable major open source projects to successfully manage growth and contributions. Consistency and predictability are a key part. We're not here to pass ultimate judgement on whether tabs or spaces are *right*. We're simply aiming for a consistent approach across our projects on major items, while allowing for as much flexibility as possible for project leads to customize on a per-project basis.
 
