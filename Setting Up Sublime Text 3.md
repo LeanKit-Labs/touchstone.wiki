@@ -1,5 +1,5 @@
 Prerequisites (be sure you've performed these steps before installing ST3:
-* [Install Node.js](InstallNodejs)
+* [Install Node.js](Install-Node.js)
 * [Install Global NPM Modules](CommonGlobalModules)
 
 > NOTE: If you don't have a license for ST3, talk to our infrastructure team about getting one.
