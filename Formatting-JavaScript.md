@@ -1,0 +1,5 @@
+The gold standard for JavaScript formatting (for us, at least) is [esformatter](https://github.com/millermedeiros/esformatter). The settings you need to apply for esformatter are in the the `formatting/EsFormatter.sublime-settings` file in this repo. See [Setting Up Sublime Text 3](Setting-Up-Sublime-Text-3) for details on how to use this file in ST3.
+
+The Visual Studio formatting settings require ReSharper - see [Setting Up Visual Studio 2013](Setting-Up-Visual-Studio-2013) for more info. (Even though Visual Studio's ReSharper set up is what will format JS when developing in VS, the esformatter setup is the real guideline.)
+
+This repo includes an `.editorconfig` file. This file assists in normalizing how indentation and line breaks are handled across multiple platforms/IDEs. Both ST3 and VS 2013 support consuming the settings in this file. The IDE setup guides for ST3 and VS 2013 cover how to incorporate this file.
