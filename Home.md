@@ -6,6 +6,9 @@ Welcome to ***Touchstone*** - the overall guide to LeanKit's coding and project 
 In other words - it's not fair to put forth style guides without automating as much of it as humanly possible.
 
 ### Guides
+If you haven't set up your IDEs for linting/formatting yet, you'll want to start here:
+#### [Setting Up Sublime Text 3](Setting-Up-Sublime-Text-3)
+#### [Setting Up Visual Studio 2013](Setting-Up-Visual-Studio-2013)
 
 #### [Linting JavaScript](Linting JavaScript)
 #### [Formatting JavaScript](Formatting JavaScript)
@@ -22,7 +25,3 @@ We're standardizing on Sublime Text 3 and Visual Studio (currently 2013). **ST3 
 > But....I LOVE WebStorm!
 
 Actually, me too. But the goal here is to gain the efficiencies that come from adopting standards and automating the minutiae. There are lots of tools for both ST3 and VS that we'll be able to take advantage of - but many additional tools will be developed over time by our team. Focusing on these two IDEs means we get better quality tooling and we don't lose the efficiency gains by supporting other IDEs.
-
-#### [Setting Up Sublime Text 3](Setting-Up-Sublime-Text-3)
-
-#### [Setting Up Visual Studio 2013](Setting-Up-Visual-Studio-2013)
