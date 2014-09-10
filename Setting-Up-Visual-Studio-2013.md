@@ -17,3 +17,5 @@
 * Clear the contents of the jshint settings file.
 * Copy and paste the contents of the [`linting/JavaScript/VisualStudio/.jshintrc`](https://github.com/LeanKit-Labs/touchstone/blob/master/linting/JavaScript/VisualStudio/.jshintrc) file into the Web Essentials jshint settings file. Save and close.
 * JSHint errors will now appear in your Error List window in Visual Studio.
+
+The Visual Studio `.jshintrc` file is intended to be used with the Web Essentials extension. In general, it should cover any client JavaScript linting concerns. However, the `specs/.jshintrc` file should be used if tests are introduced to the .NET-based JavaScript code.
