@@ -8,6 +8,7 @@ Prerequisites (be sure you've performed these steps before installing ST3:
 * Download and install [Sublime Text 3](http://www.sublimetext.com/3)
 * Install the following packages (refer to the [Package Control docs](https://sublime.wbond.net/docs) for questions on how to use it):
     * EsFormatter
+    * EditorConfig
     * SublimeLinter
     * SublimeLinter-jshint
     * SublimeLinter-jsxhint
