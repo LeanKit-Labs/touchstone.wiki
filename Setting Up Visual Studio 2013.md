@@ -9,7 +9,9 @@
 * Install our fork of the [ReSharper.AutoFormatOnSave Visual Studio Extension](https://github.com/LeanKit-Labs/touchstone/raw/master/formatting/ReSharper.AutoFormatOnSave.vsix)
 * On your ReSharper menu in Visual Studio, select "Manage Options"
 * On the "Import/Export Settings" menu (near top left), select Import From File.
-* Assuming you've cloned the touchstone repo, browse to the [`formatting/JavaScript-ReSharper.DotSettings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/JavaScript-ReSharper.DotSettings) file and select it.
+* Assuming you've cloned the touchstone repo, browse to the [`formatting/JavaScript-ReSharper.DotSettings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/JavaScript-ReSharper.DotSettings) file and import it.
+* Next, install the [EditorConfig Visual Studio Extension](http://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328)
+* Then copy the [`.editorconfig`](https://github.com/LeanKit-Labs/touchstone/blob/master/.editorconfig) file from the touchstone repo to the root of where you store your git repositories. (EditorConfig will check each parent directory until it finds an `.editorconfig` file, so as long as it's above where your VS Projects are stored, you should be fine.)
 
 ###Linting Setup
 * Install the [Web Essentials]() Visual Studio Extension.
