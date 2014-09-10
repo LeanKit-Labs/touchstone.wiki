@@ -6,8 +6,3 @@ Under `linting/JavaScript` in this repo, there are four folders: `node`, `specs`
 
 The prerequisites above have their own prerequisites as well. If you've set them up properly, then putting these .jshintrc's in the proper place in your project is all you need to do.
 
-###Sublime Text 3
-If you're project involves web assets, you typically want the `webclient/.jshintrc` at the project root. Put the `specs/.jshintrc` file under your spec/tests folder. For directories containing Node.js code, use the `node/.jshintrc` file.
-
-The Visual Studio `.jshintrc` file is intended to be used with the Web Essentials extension. See 
-[Setting Up Visual Studio](Setting-Up-Visual-Studio-2013) for more info. In general, the .jshintrc for Visual Studio should cover any client JavaScript linting concerns. However, the `specs/.jshintrc` file should be used if tests are introduced to the .NET-based JavaScript code.
