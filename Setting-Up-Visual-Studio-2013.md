@@ -14,7 +14,7 @@
 * Then copy the [`.editorconfig`](https://github.com/LeanKit-Labs/touchstone/blob/master/.editorconfig) file from the touchstone repo to the root of where you store your git repositories. (EditorConfig will check each parent directory until it finds an `.editorconfig` file, so as long as it's above where your VS Projects are stored, you should be fine.)
 
 ###Linting Setup
-* Install the [Web Essentials]() Visual Studio Extension.
+* Install the [Web Essentials](http://vswebessentials.com/) Visual Studio Extension.
 * In Visual Studio, open the Web Essentials Menu and select "Edit Global JSHint settings"
 * Clear the contents of the jshint settings file.
 * Copy and paste the contents of the [`linting/JavaScript/VisualStudio/.jshintrc`](https://github.com/LeanKit-Labs/touchstone/blob/master/linting/JavaScript/VisualStudio/.jshintrc) file into the Web Essentials jshint settings file. Save and close.
