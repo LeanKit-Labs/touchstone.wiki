@@ -1,0 +1,19 @@
+**Prerequisites**
+* Install Visual Studio 2013.
+* Install [ReSharper](http://www.jetbrains.com/resharper/).
+
+
+> If you need a license key for Visual Studio and/or ReSharper (or if you need the .iso installer for Visual Studio), talk to our infrastructure group.
+
+###Formatting Setup
+* Install our fork of the [ReSharper.AutoFormatOnSave Visual Studio Extension](https://github.com/LeanKit-Labs/touchstone/raw/master/formatting/ReSharper.AutoFormatOnSave.vsix)
+* On your ReSharper menu in Visual Studio, select "Manage Options"
+* On the "Import/Export Settings" menu (near top left), select Import From File.
+* Assuming you've cloned the touchstone repo, browse to the [`formatting/JavaScript-ReSharper.DotSettings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/JavaScript-ReSharper.DotSettings) file and select it.
+
+###Linting Setup
+* Install the [Web Essentials]() Visual Studio Extension.
+* In Visual Studio, open the Web Essentials Menu and select "Edit Global JSHint settings"
+* Clear the contents of the jshint settings file.
+* Copy and paste the contents of the [`linting/JavaScript/VisualStudio/.jshintrc`](https://github.com/LeanKit-Labs/touchstone/blob/master/linting/JavaScript/VisualStudio/.jshintrc) file into the Web Essentials jshint settings file. Save and close.
+* JSHint errors will now appear in your Error List window in Visual Studio.
