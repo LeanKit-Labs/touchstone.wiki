@@ -1,0 +1,32 @@
+Prerequisites (be sure you've performed these steps before installing ST3:
+* [Install Node.js](Install-Node.js)
+* [Install Global NPM Modules](Common-Global-NPM-Modules-at-LeanKit)
+* If you are on Mac OSX, you need to [update launchd.conf to set your `PATH`](Update-launchd.conf-to-Set-Your-PATH)
+
+> NOTE: If you don't have a license for ST3, talk to our infrastructure team about getting one.
+
+* Download and install [Sublime Text 3](http://www.sublimetext.com/3)
+* Install the following packages (refer to the [Package Control docs](https://sublime.wbond.net/docs) for questions on how to use it):
+    * EsFormatter
+    * SublimeLinter
+    * SublimeLinter-jshint
+    * SublimeLinter-jsxhint
+    * SublimeLinter-json
+
+###Formatting Setup
+You will need to copy and paste the contents of the [`EsFormatter.sublime-settings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/EsFormatter.sublime-settings) (included in the main Touchstone repo) into your local ST3 settings by doing the following:
+* In Sublime Text, navigate to Preferences -> Package Settings -> EsFormatter -> Settings - User
+* Copy the contents of the [`EsFormatter.sublime-settings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/EsFormatter.sublime-settings) file into your user settings file.
+* Save and close.
+
+> Important Note about ReactJS Components. Currently no formatter supports JSX files. If you're on a React project, copy the contents of the [`EsFormatter.sublime-settings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/EsFormatter.sublime-settings) (included in the main Touchstone repo) into a file named `.esformatter`, set `format_on_save` to `false` and place the file in the `components` directory (root, under which your components live).
+
+###Linting Setup
+* Next, go to Preferences -> Package Settings -> SublimeLinter -> Settings - User
+* Look for the `lint_mode` option and be sure the value is set to `"load/save"`
+* Look for the `show_errors_on_save` option and make sure it's set to `true`
+* Look for the `show_marks_in_minimap` option and make sure it's set to `true`
+* Save and close.
+
+###Which `.jshintrc` Should I Use?!
+If you're project involves web assets, you typically want the `webclient/.jshintrc` at the project root. Put the `specs/.jshintrc` file under your spec/tests folder. For directories containing Node.js code, use the `node/.jshintrc` file.
