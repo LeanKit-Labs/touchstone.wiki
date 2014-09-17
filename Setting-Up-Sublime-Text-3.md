@@ -6,6 +6,7 @@ Prerequisites (be sure you've performed these steps before installing ST3:
 > NOTE: If you don't have a license for ST3, talk to our infrastructure team about getting one.
 
 * Download and install [Sublime Text 3](http://www.sublimetext.com/3)
+* Install [Package Control](https://sublime.wbond.net/installation) for ST3
 * Install the following packages (refer to the [Package Control docs](https://sublime.wbond.net/docs) for questions on how to use it):
     * EsFormatter
     * EditorConfig
