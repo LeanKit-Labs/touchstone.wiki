@@ -6,7 +6,7 @@
 > If you need a license key for Visual Studio and/or ReSharper (or if you need the .iso installer for Visual Studio), talk to our infrastructure group.
 
 ###Formatting Setup
-* Install our fork of the [ReSharper.AutoFormatOnSave Visual Studio Extension](https://github.com/LeanKit-Labs/touchstone/raw/master/formatting/ReSharper.AutoFormatOnSave.vsix)
+* Install the [ReSharper.AutoFormatOnSave Visual Studio Extension](http://visualstudiogallery.msdn.microsoft.com/b5445a42-8c98-43cc-a4c5-7f7496f647c6)
 * On your ReSharper menu in Visual Studio, select "Manage Options"
 * On the "Import/Export Settings" menu (near top left), select Import From File.
 * Assuming you've cloned the touchstone repo, browse to the [`formatting/JavaScript-ReSharper.DotSettings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/JavaScript-ReSharper.DotSettings) file and import it.
