@@ -15,7 +15,7 @@
 
 ###Linting Setup
 * Install the [Web Essentials](http://vswebessentials.com/) Visual Studio Extension.
-* In Visual Studio, open the Web Essentials Menu and select "Edit Global JSHint settings"
+* In Visual Studio, after opening a project, open the Web Essentials Menu and select "Edit Global JSHint settings"
 * Clear the contents of the jshint settings file.
 * Copy and paste the contents of the [`linting/JavaScript/VisualStudio/.jshintrc`](https://github.com/LeanKit-Labs/touchstone/blob/master/linting/JavaScript/VisualStudio/.jshintrc) file into the Web Essentials jshint settings file. Save and close.
 * JSHint errors will now appear in your Error List window in Visual Studio.
