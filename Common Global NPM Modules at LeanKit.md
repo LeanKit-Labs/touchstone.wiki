@@ -19,3 +19,6 @@
 
 ## traceur
 `npm install -g traceur`
+
+## All the tools in a single command
+`npm install -g bower esformatter gulp jshint jsxhint mocha react-tools traceur`
