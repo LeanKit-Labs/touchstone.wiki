@@ -7,8 +7,13 @@ Prerequisites (be sure you've performed these steps before installing ST3:
 
 * Download and install [Sublime Text 3](http://www.sublimetext.com/3)
 * Install [Package Control](https://sublime.wbond.net/installation) for ST3
+* Add the LeanKit Labs EsFormatter repository! To do so:
+    * Press Command + Shift + P (or if you, as a poor soul, are on Windows, that would be Control + Shift + P) to open the Package Control menu.
+    * Then type "Add Repository - then select "Package Control: Add Repository" from the options displayed.
+    * At the bottom of ST3, you will see a prompt to enter the repository, paste this link in: https://github.com/LeanKit-Labs/EsFormatter (and hit enter)
+    * Now continue with the steps below....
 * Install the following packages (refer to the [Package Control docs](https://sublime.wbond.net/docs) for questions on how to use it):
-    * EsFormatter
+    * EsFormatter (verify in the Package Control listing that EsFormatter shows as coming from the LeanKit-Labs repo)
     * EditorConfig
     * SublimeLinter
     * SublimeLinter-jshint
