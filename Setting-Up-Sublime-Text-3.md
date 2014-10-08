@@ -27,8 +27,6 @@ You will need to copy and paste the contents of the [`EsFormatter.sublime-settin
 * Save and close.
 * Next, copy the [`.editorconfig`](https://github.com/LeanKit-Labs/touchstone/blob/master/.editorconfig) file from the touchstone repo to the root of where you store your git repositories. (EditorConfig will check each parent directory until it finds an `.editorconfig` file, so as long as it's above where your ST3 are stored, you should be fine.)
 
-> Important Note about ReactJS Components. Currently no formatter supports JSX files. If you're on a React project, copy the contents of the [`EsFormatter.sublime-settings`](https://github.com/LeanKit-Labs/touchstone/blob/master/formatting/EsFormatter.sublime-settings) (included in the main Touchstone repo) into a file named `.esformatter`, set `format_on_save` to `false` and place the file in the `components` directory (root, under which your components live).
-
 ###Linting Setup
 * Next, go to Preferences -> Package Settings -> SublimeLinter -> Settings - User
 * Look for the `lint_mode` option and be sure the value is set to `"load/save"`
