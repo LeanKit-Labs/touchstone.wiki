@@ -221,9 +221,20 @@ CSS rules should be comma separated but live on new lines:
 }
 ```
 
-CSS blocks should be separated by a single new line. not two. not 0.
+CSS blocks should be separated by a single blank line.
 
 **Right:**
+```css
+.content {
+  ...
+}
+
+.content-edit {
+  ...
+}
+```
+
+**Wrong:**
 ```css
 .content {
   ...
@@ -238,6 +249,9 @@ CSS blocks should be separated by a single new line. not two. not 0.
 .content {
   ...
 }
+
+
+
 
 .content-edit {
   ...
