@@ -1,5 +1,3 @@
-# CSS/LESS Coding Guidelines
-
 _Note: This is copied and adapted from [Medium's LESS Guidelines](https://gist.github.com/fat/a47b882eb5f84293c4ed)._
 
 LeanKit's naming conventions are adapted from the work being done in the SUIT CSS framework. Which is to say, it relies on _structured class names_ and _meaningful hyphens_ (i.e., not using hyphens merely to separate words). This is to help work around the current limits of applying CSS to the DOM (i.e., the lack of style encapsulation) and to better communicate the relationships between classes.
