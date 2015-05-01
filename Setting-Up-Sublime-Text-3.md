@@ -46,7 +46,7 @@ _(Use `windows` or `linux` in place of `osx` if you are on those operating syste
 	  "osx": "/Users/DougN/.nvm/v0.10.32/bin/jscs"
 	},
 
-	format_on_save: false
+	"format_on_save": false
 }
 ```
 
