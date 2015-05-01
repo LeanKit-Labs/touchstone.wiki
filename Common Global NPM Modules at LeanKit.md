@@ -1,27 +1,53 @@
 ## bower
-`npm install -g bower`
 
-## esformatter
-`npm install -g esformatter`
+```bash
+npm install -g bower
+```
+
+## jscs
+
+```bash
+npm install -g jscs esprima-fb
+```
 
 ## Gulp
-`npm install -g gulp`
+
+```bash
+npm install -g gulp
+```
 
 ## jshint & jsxhint
-`npm install -g jshint`
-`npm install -g jsxhint`
+
+```bash
+npm install -g jshint jsxhint
+```
 
 ## mocha
-`npm install -g mocha`
+
+```bash
+npm install -g mocha
+```
 
 ## react-tools
-`npm install -g react-tools`
 
-## traceur
-`npm install -g traceur`
+```bash
+npm install -g react-tools
+```
+
+## babel
+
+```bash
+npm install -g babel
+```
 
 ## istanbul
-`npm install -g istanbul`
+
+```bash
+npm install -g istanbul
+```
 
 ## All the tools in a single command
-`npm install -g bower esformatter gulp jshint jsxhint mocha react-tools traceur istanbul`
+
+```bash
+npm install -g bower jscs esprima-fb gulp jshint jsxhint mocha react-tools babel istanbul
+```
