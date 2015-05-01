@@ -1,4 +1,4 @@
-Prerequisites (be sure you've performed these steps before installing ST3:
+Prerequisites (be sure you've performed these steps before installing or updating ST3):
 * [Install Node.js](Install-Node.js)
 * [Install Global NPM Modules](Common-Global-NPM-Modules-at-LeanKit)
 * If you are on Mac OSX, you need to [update launchd.conf to set your `PATH`](Update-launchd.conf-to-Set-Your-PATH)
@@ -20,9 +20,9 @@ Prerequisites (be sure you've performed these steps before installing ST3:
 
 #### JSCS
 
-Many of the projects using JSCS will already have formatting setup as part of their gulp tasks. Just running `gulp format` in these projects will format your code. If you want to setup JSCS-Formatter, you'll need a few steps.
+Many of the projects using JSCS will already have formatting setup as part of their gulp tasks. Just running `gulp format` in these projects will format your code. If you want to setup the JSCS-Formatter for ST3, you'll need a few steps.
 
-First, determine which path to `node` and to `jscs`
+First, determine your path to `node` and to `jscs`
 
 ```bash
 $ which node
@@ -30,6 +30,7 @@ $ which node
 $ which jscs
 /Users/username/.nvm/v0.10.32/bin/jscs
 ```
+_If jscs is not found, install as outlined on the [Install Global NPM Modules](Common-Global-NPM-Modules-at-LeanKit) page._
 
 Then go to `Sublime Text > Preferences > Package Settings > JSCS-Formatter > Settings - User` and place the following code into the file:
 
