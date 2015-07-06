@@ -15,6 +15,8 @@ Prerequisites (be sure you've performed these steps before installing or updatin
     * SublimeLinter-jsxhint
     * SublimeLinter-json
     * SublimeLinter-jscs
+    * JSX
+
 
 ### Formatting Setup
 
@@ -63,6 +65,15 @@ You can turn `format_on_save` to `true` but if you are in a project without a `.
 * Look for the `show_errors_on_save` option and make sure it's set to `true`
 * Look for the `show_marks_in_minimap` option and make sure it's set to `true`
 * Save and close.
+
+#### Linting JSX
+
+To ensure you are getting the correct linting rules applied to `.jsx` files, you must change the syntax type to `JavaScript (JSX)`.
+
+1. Open a `.jsx` file in ST3
+1. Look for the current syntax in the lower-right corner. If it reads `JavaScript (JSX)`, you can stop here
+1. Click on the syntax name
+1. Go to the top of the menu, and choose "Open all with current extension as... > JSX > JavaScript (JSX)"
 
 ### Which `.jshintrc` Should I Use?!
 
