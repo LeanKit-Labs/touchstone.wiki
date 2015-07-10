@@ -24,7 +24,7 @@ The Visual Studio `.jshintrc` file is intended to be used with the Web Essential
 
 ###ProGet
 
-ProGet is where we store private NuGet packages. It also serves as a local cache to the main NuGet repository feed. Set it up in Visual Studio by following [these directions](http://inedo.com/support/documentation/proget/feeds/nuget/visual-studio-extension)
+ProGet is where we store private NuGet packages. It also serves as a local cache to the main NuGet repository feed. Set it up in Visual Studio by following [these directions](http://inedo.com/support/documentation/proget/feeds/nuget/visual-studio-extension). Our package URL is http://packages.leankitdev.com/nuget/nukit
 
 
 
