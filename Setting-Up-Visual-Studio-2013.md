@@ -21,3 +21,11 @@
 * JSHint errors will now appear in your Error List window in Visual Studio.
 
 The Visual Studio `.jshintrc` file is intended to be used with the Web Essentials extension. In general, it should cover any client JavaScript linting concerns. However, the `specs/.jshintrc` file should be used if tests are introduced to the .NET-based JavaScript code.
+
+###ProGet
+
+ProGet is where we store private NuGet packages. It also serves as a local cache to the main NuGet repository feed. Set it up in Visual Studio by following [these directions](http://inedo.com/support/documentation/proget/feeds/nuget/visual-studio-extension)
+
+
+
+
