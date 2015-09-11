@@ -11,11 +11,10 @@ Prerequisites (be sure you've performed these steps before installing or updatin
     * JSCS-Formatter
     * EditorConfig
     * SublimeLinter
-    * SublimeLinter-jshint
-    * SublimeLinter-jsxhint
+    * SublimeLinter-contrib-eslint
     * SublimeLinter-json
     * SublimeLinter-jscs
-    * JSX
+    * Babel
 
 
 ### Formatting Setup
@@ -75,10 +74,10 @@ To ensure you are getting the correct linting rules applied to `.jsx` files, you
 1. Click on the syntax name
 1. Go to the top of the menu, and choose "Open all with current extension as... > JSX > JavaScript (JSX)"
 
-### Which `.jshintrc` Should I Use?!
+### Which `.eslintrc` Should I Use?!
 
-If your project involves web assets, you typically want the `webclient/.jshintrc` at the project root. Put the `specs/.jshintrc` file under your spec/tests folder. For directories containing Node.js code, use the `node/.jshintrc` file.
+If your project involves web assets, you typically want the `webclient/.eslintrc` at the project root. Put the `specs/.eslintrc` file under your spec/tests folder. For directories containing Node.js code, use the `node/.eslintrc` file.
 
 ### Which `.jscsrc` Should I Use?!
 
-If your project involves web assets, you typically want `.jscsrc` files from the `webclient` directory. Which one you use depends on if you have es6 code or plan to support JSX. Chose the relevant one for your project. When using the `jsx` one, be sure to add `esprima-fb` to your package.json for the project.
+If your project involves web assets, you typically want `.jscsrc` files from the `webclient` directory. Which one you use depends on if you have es6 code or plan to support JSX. Chose the relevant one for your project.
