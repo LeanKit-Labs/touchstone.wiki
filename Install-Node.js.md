@@ -1,17 +1,8 @@
 ## Windows
 
-**Prerequisites**:
-* [Install msysgit](http://msysgit.github.io/)
-* [Install PowerShell](http://technet.microsoft.com/en-us/library/hh847837.aspx)
-* Enable PowerShell scripts by entering `set-executionpolicy remotesigned` in a PowerShell prompt.
+Verify the version of node that you need (we're currently running [v0.12.7](https://nodejs.org/en/blog/release/v0.12.7/)). Download the windows x64 installer for that version and install node. (Current node downloads are [here](https://nodejs.org/en/download/), but remember to verify it's a version we're using!)
 
-For Windows, we're currently using [nodist](https://github.com/marcelklehr/nodist) to manage different version of Node.js being installed side-by-side.
-
-* Follow the DIY Install instructions in the [nodist README](https://github.com/marcelklehr/nodist). We recommend using GitBash to clone the nodist repo, and then do the other steps (SETX steps for environment variables and the nodist selfupdate) in Powershell.
-* It's likely you will need to reboot once you set your env variables (the SETX steps).
-* Be sure to set a default global version (for example, `nodist 0.10.31`).
-
-
+> NOTE: You will rarely need to run multiple version of node on windows, as 99% of your node development will be on Mac/Linux. This is why we did away with using nodist and prefer the plain installers instead.
 
 ## Mac/Linux
 
