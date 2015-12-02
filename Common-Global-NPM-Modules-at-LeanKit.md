@@ -16,10 +16,10 @@ npm install -g jscs-jsx-rules
 npm install -g gulp
 ```
 
-## jshint & jsxhint
+## eslint
 
 ```bash
-npm install -g jshint jsxhint
+npm install -g eslint
 ```
 
 ## mocha
@@ -49,5 +49,5 @@ npm install -g istanbul
 ## All the tools in a single command
 
 ```bash
-npm install -g jscs jscs-jsx-rules esprima-fb gulp jshint jsxhint mocha react-tools babel istanbul
+npm install -g jscs jscs-jsx-rules esprima-fb gulp eslint mocha react-tools babel istanbul
 ```
