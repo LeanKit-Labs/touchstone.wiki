@@ -1,9 +1,3 @@
-## bower
-
-```bash
-npm install -g bower
-```
-
 ## jscs
 
 ```bash
@@ -55,5 +49,5 @@ npm install -g istanbul
 ## All the tools in a single command
 
 ```bash
-npm install -g bower jscs jscs-jsx-rules esprima-fb gulp jshint jsxhint mocha react-tools babel istanbul
+npm install -g jscs jscs-jsx-rules esprima-fb gulp jshint jsxhint mocha react-tools babel istanbul
 ```
