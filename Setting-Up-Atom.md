@@ -28,7 +28,7 @@ We have created a custom set of ESLint rules for Leankit in the [`eslint-config-
 * `"extends": "leankit/es6"` if you are in a folder using babel
 * `"extends": "leankit/react"` if you are in a folder containing react components
 
-**NOTE**: You can extend multiple enpoints (example: `"extends": [ "leankit/es6", "leankit/react" ]`)
+**NOTE**: You can extend multiple endpoints (example: `"extends": [ "leankit/es6", "leankit/react" ]`)
 
 ### Which `.jscsrc` Should I Use?!
 
