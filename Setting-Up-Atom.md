@@ -35,3 +35,22 @@ We have created a custom set of ESLint rules for Leankit in the [`eslint-config-
 ### Which `.jscsrc` Should I Use?!
 
 If your project involves web assets, you typically want `.jscsrc` files from the `webclient` directory. Which one you use depends on if you have es6 code or plan to support JSX. Chose the relevant one for your project.
+
+#### Notable Packages
+
+* atom-css-comb
+* caniuse
+* easy-motion-redux
+* emmet
+* git-blame
+* git-plus
+* git-time-machine
+* maybs-quit
+* merge-conflicts
+* pigments
+* react-snippets
+* sort-lines
+* tabs-to-spaces
+* terminal-plus
+* vim-mode
+* vim-surround
