@@ -8,7 +8,6 @@ In other words - it's not fair to put forth style guides without automating as m
 ### Guides
 If you haven't set up your IDEs for linting/formatting yet, you'll want to start here:
 #### [Setting Up Sublime Text 3](Setting-Up-Sublime-Text-3)
-#### [Setting Up GitHub Atom](Setting-Up-GitHub-Atom)
 #### [Setting Up Visual Studio 2013](Setting-Up-Visual-Studio-2013)
 
 #### [Linting JavaScript](Linting JavaScript)
