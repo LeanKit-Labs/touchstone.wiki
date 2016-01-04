@@ -1,8 +1,6 @@
 * Download and install [Atom](https://atom.io/)
 * Install the following packages:
-    * [`atom-beautify`](https://atom.io/packages/atom-beautify) - Beautify HTML, CSS, JavaScript, PHP, Python, Ruby, Java, C, C++, C#, Objective-C, CoffeeScript, TypeScript, and SQL in Atom
     * [`editorconfig`](https://atom.io/packages/editorconfig) - Helps developers maintain consistent coding styles between different editors
-    * [`jsformat`](https://atom.io/packages/jsformat) - javascript formatting for the atom text editor
     * [`linter`](https://atom.io/packages/linter) - A Base Linter with Cow Powers
     * [`linter-eslint`](https://atom.io/packages/linter-eslint) - Lint JavaScript on the fly, using ESLint
     * [`linter-jscs`](https://atom.io/packages/linter-jscs) - Linter plugin for JavaScript, using JSCS
@@ -38,10 +36,12 @@ If your project involves web assets, you typically want `.jscsrc` files from the
 
 #### Notable Packages
 
+* [`atom-beautify`](https://atom.io/packages/atom-beautify) - Beautify HTML, CSS, JavaScript, PHP, Python, Ruby, Java, C, C++, C#, Objective-C, CoffeeScript, TypeScript, and SQL in Atom
 * [`atom-css-comb`](https://atom.io/packages/atom-css-comb) - CSScomb is a coding style formatter for CSS (LESS|SASS|SCSS). You can easily write your own configuration to make your style sheets beautiful and consistent.
 * [`caniuse`](https://atom.io/packages/caniuse) - Quick access to the caniuse.com support tables.
 * [`easy-motion-redux`](https://atom.io/packages/easy-motion-redux) - MovementSpeed++. Jump to any word in your current view super fast. (redux)
 * [`emmet`](https://atom.io/packages/emmet) - Emmet – the essential tool for web developers
+* [`jsformat`](https://atom.io/packages/jsformat) - javascript formatting for the atom text editor
 * [`git-blame`](https://atom.io/packages/git-blame) - Toggle git-blame annotations in the gutter of atom editor.
 * [`git-plus`](https://atom.io/packages/git-plus) - Do git things without the terminal
 * [`git-time-machine`](https://atom.io/packages/git-time-machine) - Visually interact with git commit history for a file
