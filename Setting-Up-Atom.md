@@ -1,13 +1,13 @@
 * Download and install [Atom](https://atom.io/)
 * Install the following packages:
-    * atom-beautify
-    * editorconfig
-    * jsformat
-    * linter
-    * linter-eslint
-    * linter-jscs
-    * jscs-fixer
-    * react
+    * [`atom-beautify`](https://atom.io/packages/atom-beautify) - Beautify HTML, CSS, JavaScript, PHP, Python, Ruby, Java, C, C++, C#, Objective-C, CoffeeScript, TypeScript, and SQL in Atom
+    * [`editorconfig`](https://atom.io/packages/editorconfig) - Helps developers maintain consistent coding styles between different editors
+    * [`jsformat`](https://atom.io/packages/jsformat) - javascript formatting for the atom text editor
+    * [`linter`](https://atom.io/packages/linter) - A Base Linter with Cow Powers
+    * [`linter-eslint`](https://atom.io/packages/linter-eslint) - Lint JavaScript on the fly, using ESLint
+    * [`linter-jscs`](https://atom.io/packages/linter-jscs) - Linter plugin for JavaScript, using JSCS
+    * [`jscs-fixer`](https://atom.io/packages/jscs-fixer) - Atom package to run jscs --fix on your scripts
+    * [`react`](https://atom.io/packages/react) - React.js (JSX) language support, indentation, snippets, auto completion, reformatting
 
 ### Formatting Setup
 
@@ -38,19 +38,19 @@ If your project involves web assets, you typically want `.jscsrc` files from the
 
 #### Notable Packages
 
-* atom-css-comb
-* caniuse
-* easy-motion-redux
-* emmet
-* git-blame
-* git-plus
-* git-time-machine
-* maybs-quit
-* merge-conflicts
-* pigments
-* react-snippets
-* sort-lines
-* tabs-to-spaces
-* terminal-plus
-* vim-mode
-* vim-surround
+* [`atom-css-comb`](https://atom.io/packages/atom-css-comb) - CSScomb is a coding style formatter for CSS (LESS|SASS|SCSS). You can easily write your own configuration to make your style sheets beautiful and consistent.
+* [`caniuse`](https://atom.io/packages/caniuse) - Quick access to the caniuse.com support tables.
+* [`easy-motion-redux`](https://atom.io/packages/easy-motion-redux) - MovementSpeed++. Jump to any word in your current view super fast. (redux)
+* [`emmet`](https://atom.io/packages/emmet) - Emmet – the essential tool for web developers
+* [`git-blame`](https://atom.io/packages/git-blame) - Toggle git-blame annotations in the gutter of atom editor.
+* [`git-plus`](https://atom.io/packages/git-plus) - Do git things without the terminal
+* [`git-time-machine`](https://atom.io/packages/git-time-machine) - Visually interact with git commit history for a file
+* [`maybs-quit`](https://atom.io/packages/maybs-quit) - Quitting shouldn't be so easy. Modal confirmation dialogs are annoying, so why not show a quick panel instead?
+* [`merge-conflicts`](https://atom.io/packages/merge-conflicts) - Resolve git conflicts within Atom
+* [`pigments`](https://atom.io/packages/pigments) - A package to display colors in project and files.
+* [`react-snippets`](https://atom.io/packages/react-snippets) - Atom Snippets for React, React Router and Flux
+* [`sort-lines`](https://atom.io/packages/sort-lines) - Sorts your lines. Never gets tired.
+* [`tabs-to-spaces`](https://atom.io/packages/tabs-to-spaces) - Provides the ability to convert between leading tabs and spaces in a document
+* [`terminal-plus`](https://atom.io/packages/terminal-plus) - A terminal package for Atom, complete with themes and more.
+* [`vim-mode`](https://atom.io/packages/vim-mode) - Add vim modal control 
+* [`vim-surround`](https://atom.io/packages/vim-surround) - vim-surround for Atom!
