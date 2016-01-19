@@ -8,3 +8,6 @@ When contributing to a LeanKit OSS project, or any new internal project (this in
 * Once your PR has been merged, you need to run `git fetch --all`, switch to your origin master branch and then run `git merge upstream/master --ff-only`. We'd like to avoid unnecessary "Merge branch 'blah' with 'something else/blah' merg commit messages from littering the commit history. So - as long as you do *not* make changes in your origin master branch, you are safe to update your origin master after fetching all by running `git merge upstream/master`. (FWIW, we're OK with the Github merge commit messages, since it provides decent "eyeball-auditing" to see who merged what PR.)
 * This is the ideal time to *remove the feature branch* since it's no longer needed. You can do this by running `git branch -d feature-new-awesome` (which removes the local branch) and `git push origin --delete feature-new-awesome` (which removes the remote branch from your origin).
 * From there, you'd branch your origin master again for the next feature. (Note: if you already have an outstanding PR from an existing feature branch, and you need to branch for another feature, you can do so from the original feature branch.)
+
+### Tagging
+Node projects are tagged for release. Please see https://docs.google.com/document/d/1wscCItplkpYMQE4hwouFgdQ4t3opAGYtBdXacr7CuCg/ for details on tagging.
