@@ -47,6 +47,7 @@ If your project involves web assets, you typically want `.jscsrc` files from the
 * [`git-time-machine`](https://atom.io/packages/git-time-machine) - Visually interact with git commit history for a file
 * [`maybs-quit`](https://atom.io/packages/maybs-quit) - Quitting shouldn't be so easy. Modal confirmation dialogs are annoying, so why not show a quick panel instead?
 * [`merge-conflicts`](https://atom.io/packages/merge-conflicts) - Resolve git conflicts within Atom
+* [`open-in-browser`](https://atom.io/packages/open-in-browser) - Simple Package to open file in default Browser
 * [`pigments`](https://atom.io/packages/pigments) - A package to display colors in project and files.
 * [`react-snippets`](https://atom.io/packages/react-snippets) - Atom Snippets for React, React Router and Flux
 * [`sort-lines`](https://atom.io/packages/sort-lines) - Sorts your lines. Never gets tired.
