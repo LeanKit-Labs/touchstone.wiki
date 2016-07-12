@@ -1,7 +1,7 @@
 Welcome to ***Touchstone*** - the overall guide to LeanKit's coding and project style.
 
 ### Our Mission:
-> Developers should be empowered to produce consistently accessible code *without* the burden of manual overhead usually associated with heavy-handed bureaucratic enterprise-y style guides.
+> Developers should be empowered to produce consistently accessible code *without* the burden of manual overhead usually associated with heavy-handed bureaucratic enterprisey style guides.
 
 In other words - it's not fair to put forth style guides without automating as much of it as humanly possible.
 
